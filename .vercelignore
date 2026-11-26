@@ -4,6 +4,10 @@ tests
 .env
 .env.example
 README.md
+MANUAL_BOOK.md
+screenshots-panduan
+references
+presentasi.html
 phpunit.xml
 vite.config.js
 nixpacks.toml
